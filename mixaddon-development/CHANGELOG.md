@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.213
+
+- Wall button presses and real temperature and humidity changes can be written to the log. That log stays off until the Button and sensor log switch is turned on. Analog sensors are not logged.
+- Covers, climates, and the shield switches now log the changes you can see, including when a sensor or climate becomes unavailable. An analog sensor uses the Button and sensor log switch, which stays off until it is turned on.
+- The configuration editor can load and save custom boards that hold a Modbus air conditioner, and keeps every setting on them. Two custom boards cannot share an address, and a button cannot be mapped to one.
+- Board Definition lists Modbus air conditioners under Custom, after Virtuals. A custom board can hold a Carisma floor, Carisma cassette, Daikin, or Schneider climate. The address of a board already in the file stays as it was loaded, two climates of the same kind on one board need different entries, and those boards stay out of Button Mappings.
+- Analog sensor changes can be written to the log while Button and sensor log is on. Home Assistant still shows those sensors as unavailable.
+
 ## 0.212
 
 - The configuration editor can load and save virtual boards that hold a climate or a cover, and keeps the settings it does not show.
