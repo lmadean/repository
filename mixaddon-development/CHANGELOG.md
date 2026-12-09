@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.214
+
+- Adding a board fills in the first free address for that kind: C then C2 for a custom board, V then V2 for a virtual board, and the next free number for an output or input board. Two boards of the same kind cannot share an address.
+- The selected board in the sidebar is marked with a straight bar.
+- Add board opens a menu so you pick the board type, and the board is created as that type.
+- Output and input boards in the left navigation show the address and the name on one line, so more boards fit.
+- Removing the last climate on a custom board asks whether to remove the board.
+- Analog sensors show their reading in Home Assistant. A new reading is sent only when it moves by 8 counts.
+- The Custom board no longer shows Add climate at the end.
+- In the board editor, the board name is the first field and spans the full width for every board type.
+
 ## 0.213
 
 - Wall button presses and real temperature and humidity changes can be written to the log. That log stays off until the Button and sensor log switch is turned on. Analog sensors are not logged.
