@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.215
+
+- No changes to the add-on itself since 0.214.
+
 ## 0.214
 
 - Adding a board fills in the first free address for that kind: C then C2 for a custom board, V then V2 for a virtual board, and the next free number for an output or input board. Two boards of the same kind cannot share an address.
