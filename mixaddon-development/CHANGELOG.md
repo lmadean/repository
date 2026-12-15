@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.216
+
+- MQTT bridges to other brokers can be saved from the configuration page, with their topics, and the local Mosquitto broker can be restarted from that page after a confirmation.
+
 ## 0.215
 
 - No changes to the add-on itself since 0.214.
