@@ -1,5 +1,5 @@
 name: Mixlight Development
-version: "0.216"
+version: "0.217"
 slug: mixlight-devel
 description: Mixlight add-on for Raspberry PI shield (Development)
 stage: experimental
@@ -41,6 +41,7 @@ options:
   log_level: debug
   log_categories:
     - NICE
+  shield_heartbeat: false
 schema:
   mqtt_local: bool?
   mqtt_remote: bool?
@@ -55,6 +56,7 @@ schema:
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
   log_categories:
     - list(CONFIG|NODE|PROTO|MQTT|NTT|CMD|LINK|SHIELD|API|NICE)?
+  shield_heartbeat: bool?
 map:
   - type: config
     read_only: false
