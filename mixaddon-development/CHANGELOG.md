@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.217
+
+- The configuration page can add and edit 16- and 18-channel dimmer boards, mix single dimmers with RGB groups on those boards and on RGB 4/6/8 boards, and save them with the other output boards.
+- Board types in the left board list start collapsed, and you can open or close each type to show its boards.
+- When Reload finds a Mosquitto file Mixlight did not write, the Bridge page shows those bridges and any lines it cannot keep. You can review them, then confirm a one-time backup before Mixlight writes bridges from this page.
+- Optional shield heartbeat timestamp sensor (`shield_heartbeat`, default off) replaces the 5-second alive log. MQTT discovery cannot keep that sensor out of the recorder; exclude `sensor.shield_heartbeat` if you turn the option on.
+- Empty shield replies that are only zeros from the sequence field onward no longer log an unknown command sequence warning.
+
 ## 0.216
 
 - MQTT bridges to other brokers can be saved from the configuration page, with their topics, and the local Mosquitto broker can be restarted from that page after a confirmation.
