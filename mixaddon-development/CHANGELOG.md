@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.218
+
+- The Bridge page can show and change clean session and try private for each connection, and those settings stay when an existing broker file is imported and saved.
+- A trigger board `name` is kept on save and is no longer listed as an option the editor does not show.
+- Startup no longer logs a Service not enabled error when no local Home Assistant MQTT service is enabled.
+
 ## 0.217
 
 - The configuration page can add and edit 16- and 18-channel dimmer boards, mix single dimmers with RGB groups on those boards and on RGB 4/6/8 boards, and save them with the other output boards.
