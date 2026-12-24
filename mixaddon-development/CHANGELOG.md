@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.219
+
+- The configuration page scrolls as one document on phones, short windows, and Home Assistant, so every board, mapping, and bridge control stays reachable, and the tab names stay fully readable on a narrow screen.
+
 ## 0.218
 
 - The Bridge page can show and change clean session and try private for each connection, and those settings stay when an existing broker file is imported and saved.
