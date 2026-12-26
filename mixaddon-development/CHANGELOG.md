@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.220
+
+- Board editors use compact single-line rows with icon type menus, so relay, dimmer, and input boards take less space on a phone.
+
 ## 0.219
 
 - The configuration page scrolls as one document on phones, short windows, and Home Assistant, so every board, mapping, and bridge control stays reachable, and the tab names stay fully readable on a narrow screen.
