@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.222
+
+- Virtual and custom boards use compact rows with static climate, cover, and Modbus type icons.
+
 ## 0.221
 
 - Jump to board and Jump to bridge sit inside their own tabs, and dimmer and RGB channel rows share the same plain styling.
