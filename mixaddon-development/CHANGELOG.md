@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.223
+
+- Input boards show button and sensor rows without extra headings, virtual covers use raised and lowered blind icons and up and down button icons, and custom Area and Temperature each sit on their own full-width row.
+
 ## 0.222
 
 - Virtual and custom boards use compact rows with static climate, cover, and Modbus type icons.
