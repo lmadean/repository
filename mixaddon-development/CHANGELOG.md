@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.221
+
+- Jump to board and Jump to bridge sit inside their own tabs, and dimmer and RGB channel rows share the same plain styling.
+
 ## 0.220
 
 - Board editors use compact single-line rows with icon type menus, so relay, dimmer, and input boards take less space on a phone.
