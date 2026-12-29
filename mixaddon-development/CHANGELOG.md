@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.224
+
+- Dimmer boards can use 4-channel RGBW lights in the configuration editor, and Home Assistant can control their colour, white channel, and brightness.
+
 ## 0.223
 
 - Input boards show button and sensor rows without extra headings, virtual covers use raised and lowered blind icons and up and down button icons, and custom Area and Temperature each sit on their own full-width row.
