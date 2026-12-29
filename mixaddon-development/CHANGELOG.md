@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.225
+
+- Mixlight now keeps its configuration in `/config/mixlight.json`. On first start it copies a valid `mixlight.yaml` and the parsed bridges into that file, leaves `mixlight.yaml` and `mosquitto.conf` in place, and the editor saves the JSON.
+
 ## 0.224
 
 - Dimmer boards can use 4-channel RGBW lights in the configuration editor, and Home Assistant can control their colour, white channel, and brightness.
